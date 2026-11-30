@@ -1,86 +1,70 @@
-# 🔐 MERN Stack Authentication System
+# Getting Started with Create React App
 
-A secure, full-stack user authentication and authorization service built using **MongoDB**, **Express.js**, **React**, and **Node.js**. Implements stateless token-based authentication using **JSON Web Tokens (JWT)** and **bcrypt** password hashing.
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
-[![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
-[![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)](https://expressjs.com/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-[![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)](https://jwt.io/)
+## Available Scripts
 
----
+In the project directory, you can run:
 
-## ✨ Features
+### `npm start`
 
-- 👤 **User Registration & Login**: Validated inputs with encrypted password storage.
-- 🔒 **Password Hashing**: Uses `bcryptjs` with salted rounds to secure credentials.
-- 🔑 **JWT Token Generation**: Generates and verifies signed JSON Web Tokens for protected routes.
-- 🌐 **CORS Configured**: Secure cross-origin resource sharing between backend and frontend.
-- 📱 **Clean React UI**: Responsive interface for registration, login, and dashboard view.
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
----
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
 
-## 🏗️ Project Architecture
+### `npm test`
 
-```
-authentication/
-├── backend/
-│   ├── server.js          # Express entry point & API route handlers
-│   ├── package.json
-│   └── .env.example       # Example environment variables
-└── frontend/
-    ├── src/               # React components and views
-    ├── Api.js             # Centralized API service for HTTP requests
-    └── package.json
-```
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
----
+### `npm run build`
 
-## 🚀 Getting Started
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
 
-### 1. Prerequisites
-- [Node.js](https://nodejs.org/) (v16+ recommended)
-- [MongoDB](https://www.mongodb.com/) running locally or a MongoDB Atlas URI
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
 
-### 2. Backend Setup
-```bash
-cd backend
-npm install
-```
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-Create a `.env` file in the `backend/` directory:
-```env
-PORT=5001
-MONGO_URI=mongodb://127.0.0.1:27017/usecaseDB
-JWT_SECRET=your_super_secret_jwt_key
-```
+### `npm run eject`
 
-Start the backend server:
-```bash
-npm run dev
-# Server running on http://localhost:5001
-```
+**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-### 3. Frontend Setup
-In a separate terminal:
-```bash
-cd frontend
-npm install
-npm start
-# Client running on http://localhost:3000
-```
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
----
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-## 📡 API Endpoints
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-| Method | Endpoint | Description | Auth Required |
-| :--- | :--- | :--- | :--- |
-| `POST` | `/api/register` | Register a new user | ❌ |
-| `POST` | `/api/login` | Authenticate user & return JWT token | ❌ |
-| `GET` | `/api/profile` | Retrieve authenticated user profile | ✅ (Bearer Token) |
+## Learn More
 
----
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-## 📄 License
-This project is open-source and available under the ISC License.
+To learn React, check out the [React documentation](https://reactjs.org/).
+
+### Code Splitting
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+
+### Analyzing the Bundle Size
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+
+### Making a Progressive Web App
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+
+### Advanced Configuration
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+
+### Deployment
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+
+### `npm run build` fails to minify
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
